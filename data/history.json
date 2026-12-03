@@ -13358,5 +13358,237 @@
         "price": 1112.27
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "stocks": [
+      {
+        "symbol": "AGUAS-A",
+        "price": 336.7,
+        "change": 0.21,
+        "volume": 2929478
+      },
+      {
+        "symbol": "ANTARCHILE",
+        "price": 7600.0,
+        "change": 2.7,
+        "volume": 8977
+      },
+      {
+        "symbol": "BSANTANDER",
+        "price": 79.22,
+        "change": -4.55,
+        "volume": 120616950
+      },
+      {
+        "symbol": "CAP",
+        "price": 3508.2,
+        "change": -6.93,
+        "volume": 83986
+      },
+      {
+        "symbol": "CCU",
+        "price": 5100.0,
+        "change": 0.02,
+        "volume": 259239
+      },
+      {
+        "symbol": "CENCOMALLS",
+        "price": 2185.0,
+        "change": 2.1,
+        "volume": 2228777
+      },
+      {
+        "symbol": "CENCOSUD",
+        "price": 1744.0,
+        "change": 0.87,
+        "volume": 1250592
+      },
+      {
+        "symbol": "CHILE",
+        "price": 191.45,
+        "change": -3.77,
+        "volume": 72325791
+      },
+      {
+        "symbol": "CMPC",
+        "price": 960.0,
+        "change": 1.37,
+        "volume": 1415043
+      },
+      {
+        "symbol": "COLBUN",
+        "price": 158.9,
+        "change": 2.32,
+        "volume": 3156239
+      },
+      {
+        "symbol": "COPEC",
+        "price": 6751.0,
+        "change": 2.29,
+        "volume": 753736
+      },
+      {
+        "symbol": "ECL",
+        "price": 2075.0,
+        "change": 2.12,
+        "volume": 733878
+      },
+      {
+        "symbol": "ENELAM",
+        "price": 82.0,
+        "change": 0.13,
+        "volume": 3405410
+      },
+      {
+        "symbol": "ENELCHILE",
+        "price": 86.5,
+        "change": 3.84,
+        "volume": 46572974
+      },
+      {
+        "symbol": "ENTEL",
+        "price": 5870.0,
+        "change": 6.73,
+        "volume": 124090
+      },
+      {
+        "symbol": "FALABELLA",
+        "price": 6800.0,
+        "change": -1.0,
+        "volume": 1403642
+      },
+      {
+        "symbol": "IAM",
+        "price": 915.1,
+        "change": 2.25,
+        "volume": 156797
+      },
+      {
+        "symbol": "ILC",
+        "price": 25300.0,
+        "change": 2.12,
+        "volume": 85196
+      },
+      {
+        "symbol": "MALLPLAZA",
+        "price": 3654.0,
+        "change": 4.1,
+        "volume": 1228007
+      },
+      {
+        "symbol": "PARAUCO",
+        "price": 3894.9,
+        "change": 2.36,
+        "volume": 566399
+      },
+      {
+        "symbol": "QUINENCO",
+        "price": 4660.0,
+        "change": 1.06,
+        "volume": 96677
+      },
+      {
+        "symbol": "RIPLEY",
+        "price": 435.0,
+        "change": 0.46,
+        "volume": 813705
+      },
+      {
+        "symbol": "SALFACORP",
+        "price": 1160.9,
+        "change": -0.78,
+        "volume": 111270
+      },
+      {
+        "symbol": "SMU",
+        "price": 101.0,
+        "change": 1.0,
+        "volume": 5430197
+      },
+      {
+        "symbol": "SONDA",
+        "price": 258.0,
+        "change": -0.77,
+        "volume": 390113
+      },
+      {
+        "symbol": "SQM-B",
+        "price": 49760.0,
+        "change": 0.97,
+        "volume": 163808
+      },
+      {
+        "symbol": "VAPORES",
+        "price": 49.31,
+        "change": 4.14,
+        "volume": 19083893
+      }
+    ],
+    "sectors": [
+      {
+        "name": "Servicios Públicos",
+        "change": 1.23
+      },
+      {
+        "name": "Holdings e Inversiones",
+        "change": 1.88
+      },
+      {
+        "name": "Banca y Finanzas",
+        "change": -4.16
+      },
+      {
+        "name": "Industria y Materiales",
+        "change": -1.53
+      },
+      {
+        "name": "Consumo Básico",
+        "change": 0.02
+      },
+      {
+        "name": "Inmobiliario y Construcción",
+        "change": 1.94
+      },
+      {
+        "name": "Retail",
+        "change": 0.33
+      },
+      {
+        "name": "Energía",
+        "change": 2.14
+      },
+      {
+        "name": "Telecomunicaciones y Tecnología",
+        "change": 2.98
+      },
+      {
+        "name": "Salud",
+        "change": 2.12
+      },
+      {
+        "name": "Transporte",
+        "change": 4.14
+      }
+    ],
+    "market": {
+      "usdclp": {
+        "price": 1029.47,
+        "change": 0.22
+      },
+      "copper": {
+        "price": 5.69,
+        "change": 1.83
+      },
+      "penclp": {
+        "price": 296.6772
+      },
+      "arsclp": {
+        "price": 0.6366
+      },
+      "eurclp": {
+        "price": 1111.83
+      }
+    }
   }
 ]

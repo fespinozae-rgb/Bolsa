@@ -42679,5 +42679,46 @@
         "volume": 202662912
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "crypto": [
+      {
+        "symbol": "BTC",
+        "price": 52203.78,
+        "change": -11.32,
+        "volume": 126050041856
+      },
+      {
+        "symbol": "ETH",
+        "price": 1609.0,
+        "change": -2.19,
+        "volume": 31315132416
+      },
+      {
+        "symbol": "SOL",
+        "price": 67.96,
+        "change": -3.52,
+        "volume": 8281288192
+      },
+      {
+        "symbol": "BNB",
+        "price": 511.92,
+        "change": -8.3,
+        "volume": 2027387776
+      },
+      {
+        "symbol": "XRP",
+        "price": 0.86,
+        "change": -7.67,
+        "volume": 4965788160
+      },
+      {
+        "symbol": "ADA",
+        "price": 0.14,
+        "change": -3.41,
+        "volume": 555992896
+      }
+    ]
   }
 ]

@@ -42726,39 +42726,39 @@
     "crypto": [
       {
         "symbol": "BTC",
-        "price": 51618.42,
-        "change": -2.17,
-        "volume": 126382530560
+        "price": 43423.7,
+        "change": -17.7,
+        "volume": 98554970112
       },
       {
         "symbol": "ETH",
-        "price": 1581.21,
-        "change": -1.85,
-        "volume": 31045105664
+        "price": 1367.18,
+        "change": -15.13,
+        "volume": 33190475776
       },
       {
         "symbol": "SOL",
-        "price": 68.02,
-        "change": -1.13,
-        "volume": 7692934656
+        "price": 55.2,
+        "change": -19.76,
+        "volume": 10231096320
       },
       {
         "symbol": "BNB",
-        "price": 504.3,
-        "change": -2.93,
-        "volume": 2067715072
+        "price": 421.92,
+        "change": -18.79,
+        "volume": 2560728064
       },
       {
         "symbol": "XRP",
-        "price": 0.83,
-        "change": -2.89,
-        "volume": 5270580736
+        "price": 0.71,
+        "change": -16.33,
+        "volume": 6809846272
       },
       {
         "symbol": "ADA",
-        "price": 0.14,
-        "change": -0.97,
-        "volume": 512448480
+        "price": 0.12,
+        "change": -17.62,
+        "volume": 607751744
       }
     ]
   }
